@@ -1,6 +1,7 @@
 ![icon.png](https://i.postimg.cc/mrdBdbVN/icon.png)
 # NAVIGATION
-### [Home](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki)
+[![home](https://img.shields.io/badge/-home-534bae?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki)
+
 ## Content
 |**Units**|
 |:---:|
