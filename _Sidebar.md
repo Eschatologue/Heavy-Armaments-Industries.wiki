@@ -8,4 +8,6 @@
 [![Effetc](https://img.shields.io/badge/-Effect-7b1fa2?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Effects)
 [![Power](https://img.shields.io/badge/-Power-c43c00?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Power)
 [![Production](https://img.shields.io/badge/-production-00701a?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Production)
+[![Units](https://img.shields.io/badge/-Unit-004ba0?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Units)
 [![Turret](https://img.shields.io/badge/-Turret-303f9f?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Turrets)
+[![Walls](https://img.shields.io/badge/-Wall-bf360c?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Walls)
