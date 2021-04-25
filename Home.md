@@ -11,8 +11,9 @@
 
 <div align="center">
 
-### Welcome to Heavy Armaments Industries Official Wiki.
-This wiki contain everything you need to know about Heavy Armaments Industries
+**Welcome to Heavy Armaments Industries Official Wiki.**
+
+This wiki which is still **WORKS IN PROGRESS** will eventually contain everything you need to know about Heavy Armaments Industries
 
 ### Made by Eschatologue
 </div>
