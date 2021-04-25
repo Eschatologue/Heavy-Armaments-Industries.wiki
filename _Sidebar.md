@@ -2,5 +2,5 @@
 # NAVIGATION
 ### [Home](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki)
 ## Blocks
-- ### [Defenses]
-[![Turret](https://img.shields.io/badge/-Turret-blue?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Turrets)
+[![Defense](https://img.shields.io/badge/-Defenses-important?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Turrets)
+[![Turret](https://img.shields.io/badge/-Turret-red?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Turrets)
