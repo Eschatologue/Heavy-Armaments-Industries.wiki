@@ -2,4 +2,5 @@
 # NAVIGATION
 ### [Home](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki)
 ## Blocks
+- ### [Defenses]
 - ### [Turrets](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Turrets)
