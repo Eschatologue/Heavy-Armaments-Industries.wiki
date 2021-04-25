@@ -30,3 +30,11 @@ HAI expands Mindustry both armaments and industrial aspect of the game to offer 
 With a total of 33 blocks added separated into 14 turrets and 17 blocks along and 6 new units. HAI will 'hopefully' enhance your Mindustry game
 </div>
 
+<div align="center">
+
+[![forthebadge](https://forthebadge.com/images/badges/powered-by-black-magic.svg)](https://forthebadge.com)
+[![forthebadge](https://forthebadge.com/images/badges/you-didnt-ask-for-this.svg)](https://forthebadge.com)
+
+</div>
+
+
