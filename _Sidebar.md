@@ -1,13 +1,15 @@
-<h1 align="center">NAVIGATION
-
-
+<h1 align="center">
+NAVIGATION
+</h1>
 <div align="center">
 
 [![home](https://img.shields.io/badge/-home-534bae?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki)
 
 </div>
 
-## CONTENT
+<h2 align="center">
+CONTENT
+</h2>
 
 <div align="center">
 
