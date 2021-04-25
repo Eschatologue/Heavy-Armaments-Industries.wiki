@@ -1,8 +1,7 @@
-|**NAVIGATION**|
-|:---:|
+##  NAVIGATION
 [![home](https://img.shields.io/badge/-home-534bae?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki)
 
-## Content
+## CONTENT
 |**Units**|
 |:---:|
 |[![Ground](https://img.shields.io/badge/-Ground-c56000?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Units#ground) [![Naval](https://img.shields.io/badge/-Naval-005b9f?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Units#naval) [![Airborne](https://img.shields.io/badge/-Airborne-387002?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Units#airborne)|
