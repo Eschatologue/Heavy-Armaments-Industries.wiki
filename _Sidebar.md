@@ -3,5 +3,4 @@
 ### [Home](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki)
 ## Blocks
 - ### [Defenses]
-- ### [Turrets](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Turrets)
-![t](https://img.shields.io/badge/-Turret-blue)
+[![Turret](https://img.shields.io/badge/-Turret-blue?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki/Turrets)
