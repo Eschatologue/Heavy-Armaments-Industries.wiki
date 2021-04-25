@@ -3,7 +3,7 @@
 
 [![MD](https://forthebadge.com/images/badges/made-with-markdown.svg)](https://www.markdownguide.org)
 [![HTML](https://forthebadge.com/images/badges/uses-html.svg)](https://en.wikipedia.org/wiki/HTML)
-![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)
+![forthebadge](https://forthebadge.com/images/badges/built-with-resentment.svg)
 
 </div>
 <h1 align="center"> HEAVY ARMAMENTS INDUSTRIES WIKI 
@@ -28,7 +28,7 @@ With a total of 33 blocks added separated into 14 turrets and 17 blocks along an
 
 <div align="center">
 
-![forthebadge](https://forthebadge.com/images/badges/powered-by-black-magic.svg)
+[![forthebadge](https://forthebadge.com/images/badges/powered-by-coffee.svg)](https://forthebadge.com)
 
 </div>
 
