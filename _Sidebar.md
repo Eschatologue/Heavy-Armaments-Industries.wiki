@@ -1,4 +1,7 @@
 ![icon.png](https://i.postimg.cc/mrdBdbVN/icon.png)
+
+<p style="text-align: center;">Centered text</p>
+
 # NAVIGATION
 ### [Home](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki)
 ## Blocks
