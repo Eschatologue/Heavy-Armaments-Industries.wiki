@@ -1,5 +1,8 @@
-##  NAVIGATION
+<h1 align="center">NAVIGATION
+
 [![home](https://img.shields.io/badge/-home-534bae?style=for-the-badge)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki)
+
+<img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome Badge"/>
 
 ## CONTENT
 |**Units**|
