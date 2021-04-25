@@ -1,9 +1,9 @@
 [![HAI-Banner-Ex2.png](https://i.postimg.cc/nc9655q7/HAI-Banner-Ex2.png)](https://postimg.cc/TpG75t7Y)
 <div align="center">
 
-[![MD](https://forthebadge.com/images/badges/made-with-markdown.svg)](https://github.com/Eschatologue/Heavy-Armaments-Industries/wiki)
-[![HTML](https://forthebadge.com/images/badges/uses-html.svg)](https://forthebadge.com)
-[![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](https://forthebadge.com)
+[![MD](https://forthebadge.com/images/badges/made-with-markdown.svg)](https://www.markdownguide.org)
+[![HTML](https://forthebadge.com/images/badges/uses-html.svg)](https://en.wikipedia.org/wiki/HTML)
+![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)
 
 </div>
 <h1 align="center"> HEAVY ARMAMENTS INDUSTRIES WIKI 
@@ -28,7 +28,7 @@ With a total of 33 blocks added separated into 14 turrets and 17 blocks along an
 
 <div align="center">
 
-[![forthebadge](https://forthebadge.com/images/badges/powered-by-black-magic.svg)](https://forthebadge.com)\
+![forthebadge](https://forthebadge.com/images/badges/powered-by-black-magic.svg)
 
 </div>
 
