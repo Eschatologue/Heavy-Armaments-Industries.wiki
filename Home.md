@@ -6,7 +6,8 @@
 ![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)
 
 </div>
-<h1 align="center"> HEAVY ARMAMENTS INDUSTRIES WIKI 
+<h1 align="center"> 
+HEAVY ARMAMENTS INDUSTRIES WIKI 
 </h1> 
 
 <div align="center">
