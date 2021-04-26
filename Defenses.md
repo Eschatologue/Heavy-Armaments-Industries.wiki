@@ -12,5 +12,5 @@ The Ultimate Mender, heal blocks almost instantly.
 | Health | 600 | Power Use |  | Capacity | 50 | Block Full Repair Time |  | Items |  |
 | Size | 3x3 |  |  |  |  | Range |  |  |  |
 | Build Time | - |  |  |  |  |  |  |  |  |
-| Build Cost |  |  |  |  |  |  |  |  |  |
+| Build Cost |  | ![phase](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/items/item-phase-fabric.png)x 600 |  |  |  |  |  |  |  |
 </div> 
