@@ -3,7 +3,7 @@
 
 [![MD](https://forthebadge.com/images/badges/made-with-markdown.svg)](https://www.markdownguide.org)
 [![HTML](https://forthebadge.com/images/badges/uses-html.svg)](https://en.wikipedia.org/wiki/HTML)
-![forthebadge](https://forthebadge.com/images/badges/built-with-resentment.svg)
+[![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)]
 
 </div>
 <h1 align="center"> HEAVY ARMAMENTS INDUSTRIES WIKI 
