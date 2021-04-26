@@ -7,21 +7,10 @@
 
 The Ultimate Mender, heal blocks almost instantly.
 
-| Property 	| Value 	|
-|-	|:-:	|
-| General 	|  	|
-| Health 	| 600 	|
-| Size 	| 3x3 	|
-| Build Time 	| - 	|
-| Build Cost 	|  	|
-| Power 	|  	|
-| Power Use 	| - 	|
-| Items 	|  	|
-| Item Capacity 	| 50 	|
-| Function 	|  	|
-| Block Full Repair Time 	|  	|
-| Range 	|  	|
-| Activation 	|  	|
-| Requirement 	| yes 	|
-
+| General |  | Power |  | Items |  | Function |  | Activation |  |
+|-|:-:|-|-|-|-|-|-|-|-|
+| Health | 600 | Power Use |  | Capacity | 50 | Block Full Repair Time |  | Items |  |
+| Size | 3x3 |  |  |  |  | Range |  |  |  |
+| Build Time | - |  |  |  |  |  |  |  |  |
+| Build Cost |  |  |  |  |  |  |  |  |  |
 </div> 
