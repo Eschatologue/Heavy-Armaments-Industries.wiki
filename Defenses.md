@@ -1,11 +1,22 @@
+<h2 align="center"> 
+Ubermender
+</h2> 
+
 <div align="center">
 
-| NAME       | SPRITE                                                                                                                                   | SIZE  | HEALTH | POWER USE | BUILD TIME | BUILD COST                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | FUNCTION | ACTIVATION |
-|:----------:|:----------------------------------------------------------------------------------------------------------------------------------------:|:-----:|:------:|:---------:|:----------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:--------:|:----------:|
-| Ubermender | ![Ubermender](https://github.com/Eschatologue/Heavy-Armaments-Industries/blob/master/sprites/blocks/defense/enhanced-mend-projector.png) | 3 x 3 | 180/s  | 300       |            | ![phase](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/items/item-phase-fabric.png)x 600  ![Silicon](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/items/item-silicon.png)x 1200  ![plast](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/items/item-plastanium.png)x 900  ![Titanium](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/items/item-titanium.png)x 1350 |          |            |
-|            |                                                                                                                                          |       |        |           |            |                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |          |            |
-|            |                                                                                                                                          |       |        |           |            |                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |          |            |
-|            |                                                                                                                                          |       |        |           |            |                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |          |            |
+![umender](https://github.com/Eschatologue/Heavy-Armaments-Industries/blob/master/sprites/blocks/defense/enhanced-mend-projector.png)
 
-</div> 
+"The ultimate mender, heal blocks almost instantly"
+
+ **GENERAL**    | ****  | **POWER**     | ****  | **FUNCTION**               | ****      
+:--------------:|:-----:|:-------------:|:-----:|:--------------------------:|:---------:
+ **Health**     | 600   | **Power Use** | 150/s | **Capacity**               | 30 Items  
+ **Size**       | 3 x 3 |               |       | **Block Full Repair Time** | 2         
+ **Built Time** |       |               |       | **Range**                  | 78        
+ **Build Cost** |       |               |       |                            |           
+
+
+
+
+</div>
 
