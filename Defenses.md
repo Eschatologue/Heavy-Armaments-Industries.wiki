@@ -49,7 +49,7 @@ Build Cost
 
 ![Lead](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/items/item-lead.png) x 50
 ![Silicon](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/items/item-silicon.png) x 20
-![Titanium](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/items/item-plastanium.png) x 35
+![Titanium](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/items/item-titanium.png) x 35
 </div>
 
 ***
@@ -60,7 +60,7 @@ Regenerator
 
 <div align="center">
 
-![overdriver](https://github.com/Eschatologue/Heavy-Armaments-Industries/blob/master/sprites/blocks/defense/overdriver.png)
+![regenerator](https://github.com/Eschatologue/Heavy-Armaments-Industries/blob/master/sprites/blocks/defense/regenerator.png)
 
 "Rapidly repairs blocks in its vicinity"
 
@@ -76,5 +76,5 @@ Build Cost
 
 ![Lead](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/items/item-lead.png) x 175
 ![Silicon](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/items/item-silicon.png) x 120
-![Titanium](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/items/item-plastanium.png) x 120
+![Titanium](https://github.com/Anuken/Mindustry/blob/master/core/assets-raw/sprites/items/item-titanium.png) x 120
 </div>
